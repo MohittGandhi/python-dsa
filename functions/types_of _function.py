@@ -21,5 +21,10 @@ def count_num(n):
 
 print(count_num(4))
 
+chai_types = ["light","kadak","ginger","kadak"]
+#lambda is a anonymous function with use and through function.
+strong_chai = list(filter(lambda chai: chai == "kadak" ,chai_types))
+
+print(strong_chai)
 
 
